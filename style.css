@@ -1,11 +1,46 @@
 body{
-    background-color: rgb(35, 78, 78)
+    background-color: rgb(45, 92, 38)
 }
 
 h1{
-    color:rgb(230, 217, 183)
+    color:rgb(235, 227, 207);
+    font-size: 40px;
+   
 }
 
 p{
-    color:rgb(241, 220, 194)
+    color:rgb(235, 227, 207);
+    font-family:Cambria;
+     font-size: 15px;  
 }
+
+h2{
+    color:rgb(235, 227, 207);
+    font-size: 30px;
+}
+
+p{
+    color:rgb(235, 227, 207);
+    font-family:Cambria;  
+}
+
+h3{
+    color:rgb(235, 227, 207);
+    font-size: 30px;
+}
+
+p{
+    color:rgb(235, 227, 207);
+    font-family:Cambria;  
+}
+
+h4{
+    color:rgb(235, 227, 207);
+     font-size: 30px;
+}
+
+p{
+    color:rgb(235, 227, 207);
+    font-family:Cambria;  
+}
+
